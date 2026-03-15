@@ -1,0 +1,14 @@
+.vs/
+node_modules/
+dist/
+coverage/
+*.log
+
+client/node_modules/
+client/dist/
+client/.vite/
+client/.env
+
+server/node_modules/
+server/.env
+
